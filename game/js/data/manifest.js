@@ -1,0 +1,25 @@
+// Written by tools/cut_sprites.py. Do not edit.
+window.ASSET_MANIFEST = {
+  "couple_cuddle": "art/sprites/couple_cuddle.png",
+  "couple_hug": "art/sprites/couple_hug.png",
+  "couple_selfie": "art/sprites/couple_selfie.png",
+  "him_face_embarrassed": "art/sprites/him_face_embarrassed.png",
+  "him_face_kiss": "art/sprites/him_face_kiss.png",
+  "him_face_serious": "art/sprites/him_face_serious.png",
+  "him_face_shy": "art/sprites/him_face_shy.png",
+  "him_face_smile": "art/sprites/him_face_smile.png",
+  "him_face_surprised": "art/sprites/him_face_surprised.png",
+  "him_idle": "art/sprites/him_idle.png",
+  "him_wave": "art/sprites/him_wave.png",
+  "piggy_celebrate": "art/sprites/piggy_celebrate.png",
+  "piggy_face_angry": "art/sprites/piggy_face_angry.png",
+  "piggy_face_confused": "art/sprites/piggy_face_confused.png",
+  "piggy_face_crying": "art/sprites/piggy_face_crying.png",
+  "piggy_face_excited": "art/sprites/piggy_face_excited.png",
+  "piggy_face_happy": "art/sprites/piggy_face_happy.png",
+  "piggy_face_pouty": "art/sprites/piggy_face_pouty.png",
+  "piggy_face_shy": "art/sprites/piggy_face_shy.png",
+  "piggy_face_sleepy": "art/sprites/piggy_face_sleepy.png",
+  "piggy_idle": "art/sprites/piggy_idle.png",
+  "title_couple": "art/sprites/title_couple.png"
+};
